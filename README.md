@@ -1,4 +1,4 @@
-﻿# 🏏 IPL Intelligence — Data Analytics & Power BI Dashboard
+# 🏏 IPL Intelligence — Data Analytics & Power BI Dashboard
 
 An end-to-end IPL data analytics project exploring match results, team performance, player statistics, toss decisions, and season-wise trends using Python, Pandas, and Microsoft Power BI.
 
@@ -111,15 +111,17 @@ The project includes an interactive Power BI dashboard with five dedicated analy
 
 ### Dashboard Screenshots
 
-The five dashboard screenshots are available in the repository's `screenshots` folder:
+The Power BI dashboard consists of five analytical pages:
 
-- [IPL Overview](screenshots/overview.png)
-- [Team Analysis](screenshots/team_analysis.png)
-- [Player Analysis](screenshots/player_analysis.png)
-- [Toss & Match Analysis](screenshots/toss_match_analysis.png)
-- [Season Analysis](screenshots/season_analysis.png)
+1. IPL Overview
+2. Team Analysis
+3. Player Analysis
+4. Toss & Match Analysis
+5. Season Analysis
 
-**[Download the complete Power BI Dashboard](dashboard/dashboard.pbix)**
+The complete interactive dashboard is available here:
+
+[Download IPL Intelligence Power BI Dashboard](dashboard/dashboard.pbix)
 
 ## ⚙️ How to Run the Project
 
