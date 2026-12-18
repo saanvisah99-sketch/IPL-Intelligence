@@ -1,0 +1,17 @@
+# Raw IPL JSON dataset
+data/raw/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+
+# Environment variables and secrets
+.env
+
+# System files
+.DS_Store
+Thumbs.db
