@@ -6,7 +6,7 @@ An end-to-end IPL data analytics project exploring match results, team performan
 
 IPL Intelligence transforms raw Indian Premier League (IPL) match data into meaningful insights through data processing, exploratory data analysis, and interactive visualizations.
 
-The project uses historical IPL match data to identify team performance patterns, analyze individual player contributions, and understand factors influencing match outcomes.
+The project uses historical IPL match and ball-by-ball delivery data to identify team performance patterns, analyze individual player contributions, and understand factors influencing match outcomes.
 
 ## 🎯 Project Objectives
 
@@ -38,11 +38,17 @@ IPL-Intelligence/
 │   └── processed/           # Cleaned datasets and analysis outputs
 │
 ├── dashboard/
-│   └── dashboard.pbix       # Power BI dashboard
+│   ├── dashboard.pbix
+│   └── screenshots/
+│       ├── overview.png
+│       ├── team_analysis.png
+│       ├── player_analysis.png
+│       ├── toss_match_analysis.png
+│       └── season_analysis.png
 │
-├── build_dataset.py         # Builds match and delivery datasets
-├── main_analysis.py         # Main analytics pipeline
-├── validate_dataset.py      # Dataset validation
+├── build_dataset.py
+├── main_analysis.py
+├── validate_dataset.py
 ├── check_outcomes.py
 ├── count_matches.py
 ├── explore_match.py
@@ -97,15 +103,39 @@ Based on the current analysis:
 
 ## 📈 Power BI Dashboard
 
-The project includes an interactive Power BI dashboard designed to explore IPL statistics through visual reports.
+An interactive Power BI dashboard featuring five dedicated pages for exploring IPL statistics and performance trends.
 
-**Dashboard pages:**
-- IPL Overview
-- Team & Player Analysis
-- Toss & Match Analysis
-- Season Analysis
+### 1. IPL Overview
 
-*Dashboard screenshots will be added here.*
+A high-level overview of IPL statistics and key performance indicators.
+
+![IPL Overview](dashboard/screenshots/overview.png)
+
+### 2. Team Analysis
+
+Exploring team performance, overall wins, and season-wise comparisons.
+
+![Team Analysis](dashboard/screenshots/team_analysis.png)
+
+### 3. Player Analysis
+
+Analyzing individual player contributions, batting performance, and bowling statistics.
+
+![Player Analysis](dashboard/screenshots/player_analysis.png)
+
+### 4. Toss & Match Analysis
+
+Understanding toss decisions, match outcomes, and chasing versus defending trends.
+
+![Toss & Match Analysis](dashboard/screenshots/toss_match_analysis.png)
+
+### 5. Season Analysis
+
+Exploring season-wise trends and changes in IPL performance over time.
+
+![Season Analysis](dashboard/screenshots/season_analysis.png)
+
+**Explore the complete interactive dashboard:** [Download Power BI Dashboard](dashboard/dashboard.pbix)
 
 ## ⚙️ How to Run the Project
 
@@ -149,7 +179,7 @@ Open `dashboard/dashboard.pbix` using Microsoft Power BI Desktop.
 
 The project uses historical IPL match and ball-by-ball delivery data stored in JSON format.
 
-Raw JSON files are excluded from this repository to keep the repository lightweight. Processed datasets and analytical outputs are included.
+Raw JSON files are excluded from this repository to keep it lightweight. Processed datasets and analytical outputs are included.
 
 Please refer to the original dataset's license and attribution requirements before redistributing its contents.
 
